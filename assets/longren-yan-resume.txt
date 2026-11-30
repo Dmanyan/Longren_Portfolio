@@ -1,0 +1,38 @@
+LONGREN YAN
+Game Designer & Interactive Designer
+
+New York, NY
+Email: yanlongren1106@gmail.com
+Portfolio: https://dmanyan.github.io/portfolio/
+Games: https://dmanly.itch.io/
+LinkedIn: https://www.linkedin.com/in/longren-yan-5054b7339
+
+Parsons Design & Technology student focused on game systems, puzzle levels, and interactive experiences. Builds playable prototypes in Unity and C#, with creative coding and cross-disciplinary collaboration across spatial and visual projects.
+
+EDUCATION
+Parsons School of Design, The New School
+BFA Design & Technology | Game design focus
+Expected graduation: May 2027 | GPA: 3.89
+
+SELECTED PROJECTS
+
+Simply Train Stuff | Unity | Browser game
+- A Unity game published on itch.io and playable in the browser.
+
+Last Step | GMTK Game Jam 2026 | Team project
+- Designed 2D puzzle levels around stamina limits and clone-switching; co-developed the concept and story.
+
+Pigeon Wall | Level & narrative design
+- Designed the map, terrain, and narrative for a browser parkour game about rescuing pigeons.
+
+old assets VS | Gameplay logic & data configuration
+- Implemented unit placement, battle states, economy, and win/lose logic in C#; configured unit attributes with ScriptableObjects.
+
+SKILLS & TOOLS
+Design: Gameplay loops, puzzle levels, procedural layouts, concept and narrative, player feedback.
+Prototyping: Unity 6, C#, ScriptableObjects, Input System, triggers and physics, WebGL publishing.
+Creative practice: p5.js, ml5.js, HTML/CSS/JavaScript, Piskel pixel art, FBX/UI integration; Maya modeling and UV fundamentals.
+
+EXPERIENCE
+Game Jam Operations & Judging Intern | 共创世界
+- Supported community and Game Jam operations, handled user feedback and moderation, and participated in reviewing summer Game Jam submissions.

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18113c">
+  <title>Longren Yan — Game & Interactive Design</title>
+  <meta name="description" content="Longren Yan is a game and interactive designer at Parsons. Explore playful systems, puzzle levels, interactive worlds, and creative coding experiments.">
+  <meta property="og:title" content="Longren Yan — Playful systems. Curious worlds.">
+  <meta property="og:description" content="Game design, interactive experiences, and creative experiments by Longren Yan. Parsons, graduating May 2027.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css"><script defer src="content.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Longren Yan home"><span class="brand-mark" aria-hidden="true">L<span>Y</span></span><span>Longren Yan<span class="brand-sub">Game & interactive design</span></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">+</span></button>
+    <nav id="main-nav" aria-label="Main navigation"><a href="#work">My work</a><a href="#sketchbook">Sketchbook</a><a href="#about">About</a><a href="resume.html">Résumé</a><a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">✳</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy"><div class="eyebrow"><span class="small-cross" aria-hidden="true">✳</span> A little curiosity goes a long way</div><h1 id="hero-title">Playful systems.<br><em>Curious worlds.</em></h1><p>I’m Longren, a game and interactive designer.<br>I turn small observations into things you can play.</p><div class="hero-actions"><a class="button lime" href="#work">Explore my work <span aria-hidden="true">+</span></a><a class="text-link" href="resume.html">View résumé</a></div><div class="hero-caption"><span>Parsons School of Design</span><span>Class of 2027 · New York</span></div></div>
+      <div class="hero-art" id="hero-art"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="hero-art-label mono">FROM MY SKETCHBOOK TO YOUR SCREEN</div><div class="art-stage"><img id="hero-image" src="assets/night-landscape.png" alt="Original illustration by Longren Yan" fetchpriority="high"><div class="art-vignette"></div><span class="art-corner top-left"></span><span class="art-corner bottom-right"></span><div class="art-caption"><span class="mono" id="hero-art-title">Night landscape</span><span class="mono">Artwork by Longren</span></div></div><div class="art-sticker"><span>Made to</span><strong>be curious.</strong><span aria-hidden="true">✳</span></div><button class="shuffle-art" id="shuffle-art" aria-label="Show another original artwork"><span aria-hidden="true">↻</span> Change the view</button><div class="hero-art-count mono" id="art-count" aria-live="polite">01 / 03</div></div>
+      <div class="hero-bottom mono"><span>GAME DESIGN · INTERACTIVE EXPERIENCES · CREATIVE CODING</span><span>SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span></div>
+    </section>
+    <div class="intro-strip"><p>Rules to play with.<br><span>Worlds to get lost in.</span></p><p>I work across gameplay, level design, and creative technology—connecting an idea, a player’s action, and the feedback that makes it feel alive.</p><span class="strip-star" aria-hidden="true">✳</span></div>
+    <section id="work" class="work-section section-pad" aria-labelledby="work-title">
+      <div class="section-heading"><h2 id="work-title">My <em>work.</em></h2></div>
+      <div class="filters" role="group" aria-label="Work sections">
+        <button class="filter active" aria-pressed="true" aria-controls="work-view" data-filter="all">All work <span data-count></span></button>
+        <button class="filter" aria-pressed="false" aria-controls="work-view" data-filter="level-design">Level Design <span data-count></span></button>
+        <button class="filter" aria-pressed="false" aria-controls="work-view" data-filter="game-design">Game Design <span data-count></span></button>
+        <button class="filter" aria-pressed="false" aria-controls="work-view" data-filter="p5js">p5.js <span data-count></span></button>
+      </div>
+      <p class="sr-only" id="filter-status" role="status"></p>
+      <section id="work-view" aria-labelledby="work-view-title"><h3 id="work-view-title" class="work-view-title">All work</h3><div id="project-grid" class="project-grid"></div></section>
+      <a class="archive-link" href="https://dmanly.itch.io/" target="_blank" rel="noopener noreferrer">More on itch.io <span aria-hidden="true">+</span></a>
+    </section>
+    <section id="sketchbook" class="playground section-pad" aria-labelledby="sketchbook-title"><span id="playground" aria-hidden="true"></span><div class="section-heading"><h2 id="sketchbook-title">Sketchbook.</h2><p>Drawings and character studies.</p></div><div class="art-gallery" id="art-gallery"></div></section>
+    <section id="about" class="about section-pad" aria-labelledby="about-title"><div class="about-visual"><img id="portrait" src="assets/portrait.jpg" alt="Longren Yan" loading="lazy"><div class="portrait-note"><span class="mono">HELLO, I’M</span><strong>Longren.</strong><span class="note-doodle" aria-hidden="true">☺</span></div></div><div class="about-copy"><div class="eyebrow dark">Designer. Maker. Curious person.</div><h2 id="about-title">I like to make<br><em>fun stuff.</em></h2><p class="about-lead">Originally from Harbin, China. Now studying Design & Technology at Parsons in New York, with a focus on game design.</p><p>My work moves between game mechanics, interactive spaces, and visual experiments. I enjoy finding a playful idea in an ordinary situation, then building a prototype to explore how it feels.</p><p>Sometimes that means a puzzle with limited stamina. Sometimes it means rooftop parkour, or a camera that answers back with pixels and sound.</p><div class="about-facts"><div><span class="mono">EDUCATION</span><strong>BFA, Design & Technology</strong><span>Parsons School of Design</span></div><div><span class="mono">NEXT CHAPTER</span><strong>Graduating May 2027</strong><span>Game & interactive design</span></div></div><div class="skill-chips"><span>Unity & C#</span><span>Gameplay & level design</span><span>p5.js & ml5.js</span><span>HTML / CSS / JavaScript</span><span>Cross-disciplinary collaboration</span></div><a class="button ink" href="resume.html">A little more about me <span aria-hidden="true">+</span></a></div></section>
+    <section id="contact" class="contact section-pad" aria-labelledby="contact-title"><div class="eyebrow">For opportunities, collaborations, or a good conversation</div><h2 id="contact-title">Let’s make<br>something <em>playful.</em><span class="contact-star" aria-hidden="true">✳</span></h2><div class="contact-bottom"><a class="email-link" href="mailto:yanlongren1106@gmail.com">yanlongren1106@gmail.com</a><button class="copy-email" id="copy-email">Copy email <span aria-hidden="true">+</span></button><span class="copy-status" role="status" id="copy-status"></span><div class="social-links"><a href="https://dmanly.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a><a href="https://www.linkedin.com/in/longren-yan-5054b7339" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="resume.html">Résumé</a></div></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="index.html">Longren Yan <span class="footer-cross" aria-hidden="true">✳</span></a><span>Made with curiosity. Built for play.</span><a href="#main">Back to top</a></footer>
+  <dialog id="art-dialog" class="art-dialog" aria-labelledby="art-dialog-title"><button class="dialog-close" aria-label="Close artwork">Close <span aria-hidden="true">×</span></button><img alt=""><p id="art-dialog-title"></p></dialog>
+  <noscript><div class="noscript-note">For the interactive project collection, please enable JavaScript. You can also <a href="https://dmanly.itch.io/">browse Longren’s games on itch.io</a> or <a href="resume.html">read the résumé</a>.</div></noscript>
+</body>
+</html>
