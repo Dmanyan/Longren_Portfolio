@@ -4,9 +4,9 @@ window.PORTFOLIO = {
   work: [
     {id: 'last-step', section: 'level-design'},
     {id: 'dmans-intern', section: 'game-design'},
+    {id: 'imland', section: 'game-design'},
     {id: 'fight-back', section: 'level-design'},
     {id: 'pigeon-wall', section: 'level-design'},
-    {id: 'imland', section: 'game-design'},
     {id: 'simply-train-stuff', section: 'game-design'},
     {id: 'battle-sim', section: 'game-design'},
     {id: 'dman-sim', section: 'game-design'},
@@ -54,7 +54,7 @@ window.PORTFOLIO = {
         "8 weeks",
         "Blockout"
       ],
-      "image": "https://i.ytimg.com/vi/vXWikHdnULw/hqdefault.jpg",
+      "image": "assets/fight-back/cover-night-estate.png",
       "overview": [
         "Fight Back is an eight-week level design project built in Unreal Engine 5. I developed a non-linear sandbox around a country house, with an opening overlook, two approaches to the grounds, and connected interior spaces.",
         "The story follows a butcher trapped in predatory debt who turns against the lender. The intended mission is to reach the target inside the house and escape. An optional search for a book key and a bank card adds a detour through the basement.",

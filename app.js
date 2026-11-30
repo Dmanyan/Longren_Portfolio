@@ -10,7 +10,7 @@
   const workProjects = data.work.map(entry=>({...data.projects.concat(data.workExtras).find(p=>p.id===entry.id), section:entry.section}));
   const projects = [...data.projects].sort((a,b) => order.indexOf(a.id) - order.indexOf(b.id));
   const media = {
-    'fight-back': {image:'https://i.ytimg.com/vi/vXWikHdnULw/hqdefault.jpg', alt:'Preview of the Fight Back level flythrough', caption:'Fight Back — preview from my level flythrough on YouTube.'},
+    'fight-back': {image:'assets/fight-back/cover-night-estate.png', alt:'Fight Back illustrated cover with a country house and branching paths lit by warm lamps at night', caption:'Fight Back — cover illustration inspired by the level.'},
     'imland': {image:'assets/imland.jpg', alt:'IMLAND cover with floating islands, palm trees, a whale and a skull', caption:'Official IMLAND cover from itch.io.'},
     'this-is-not-a-game': {image:'assets/this-is-not-a-game.jpg', alt:'This is not a Game cover with a corridor, landscape and a crowd of silhouettes', caption:'Official This is not a Game cover from itch.io.'},
     'battle-sim': {image:'assets/old-assets-vs.png', alt:'old assets VS pixel-art character', caption:'old assets VS — project artwork.'},
